@@ -11,5 +11,6 @@ A checked directory of free services and guides from [Peace & Humanity Welfare O
 - 🎁 [Give from abroad](https://phwo.org/give-from-abroad/)
 - 🌍 [Volunteer online](https://phwo.org/volunteer/)
 - 💚 [Donate with trust](https://phwo.org/donate/)
-
+- 💍 [Free Rishta Desk (matrimonial service)](https://phwo.org/rishta-desk/)
+  
 Know a free, trustworthy resource for people in Pakistan? Open an issue.
